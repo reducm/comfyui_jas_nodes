@@ -1,0 +1,24 @@
+{
+  "1": {
+    "inputs": {
+      "prompt": "a luxury perfume ad shot on a reflective black surface with dramatic studio lighting and elegant cinematic styling",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "model": "openai/gpt-5.4-image-2",
+      "aspect_ratio": "1:1",
+      "quality": "medium",
+      "seed": 0,
+      "system_prompt": "Generate a high-quality image that follows the user's prompt closely."
+    },
+    "class_type": "JASOpenRouterTextToImage"
+  },
+  "2": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "filename_prefix": "jas_openrouter_text_to_image"
+    },
+    "class_type": "SaveImage"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "1": {
+    "inputs": {
+      "prompt": "a cinematic portrait of a fox detective in a rainy neon street, detailed, atmospheric",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-image-2",
+      "quality": "low",
+      "background": "auto",
+      "size": "1024x1024",
+      "custom_width": 1024,
+      "custom_height": 1024,
+      "n": 1,
+      "seed": 0
+    },
+    "class_type": "JASOpenAITextToImage"
+  },
+  "2": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "filename_prefix": "jas_openai_text_to_image"
+    },
+    "class_type": "SaveImage"
+  }
+}

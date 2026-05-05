@@ -1,0 +1,25 @@
+{
+  "1": {
+    "inputs": {
+      "prompt": "a stylish sci-fi fashion portrait with glossy cinematic lighting and elegant product-ad composition",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "model": "gemini-3.1-flash-image-preview",
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "response_modalities": "IMAGE",
+      "seed": 0,
+      "system_prompt": "Generate high-quality images that follow the user's prompt closely."
+    },
+    "class_type": "JASGeminiNanoBananaTextToImage"
+  },
+  "2": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "filename_prefix": "jas_nanobanana_text_to_image"
+    },
+    "class_type": "SaveImage"
+  }
+}

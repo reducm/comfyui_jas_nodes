@@ -1,0 +1,35 @@
+{
+  "1": {
+    "inputs": {
+      "image": "example_input.png"
+    },
+    "class_type": "LoadImage"
+  },
+  "2": {
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "prompt": "restyle this image into a premium editorial portrait with stronger cinematic light, refined skin tones, and luxury-fashion mood",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "model": "gemini-3.1-flash-image-preview",
+      "aspect_ratio": "auto",
+      "resolution": "1K",
+      "response_modalities": "IMAGE",
+      "seed": 0,
+      "system_prompt": "Edit the input image according to the user's instruction while preserving important visual identity where possible."
+    },
+    "class_type": "JASGeminiNanoBananaImageEdit"
+  },
+  "3": {
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "jas_nanobanana_image_edit"
+    },
+    "class_type": "SaveImage"
+  }
+}
