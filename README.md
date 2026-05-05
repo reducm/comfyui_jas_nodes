@@ -48,6 +48,14 @@ Install dependency:
 python -m pip install -r requirements.txt
 ```
 
+## Quick Start
+
+1. Clone this repository into `ComfyUI/custom_nodes/comfyui_jas_nodes`
+2. Install dependencies with `python -m pip install -r requirements.txt`
+3. Set the API key you want to use, such as `OPENAI_API_KEY`, `GEMINI_API_KEY`, or `OPENROUTER_API_KEY`
+4. Restart ComfyUI
+5. Search for `JAS` in the node menu and load one of the example workflows if needed
+
 ## Installation
 
 ### Recommended cross-platform layout
@@ -60,21 +68,7 @@ ComfyUI/custom_nodes/comfyui_jas_nodes
 
 Then restart ComfyUI.
 
-### Current local development layout used in this workspace
-
-In this machine, the real project lives at:
-
-```text
-E:\comfyui_jas_nodes
-```
-
-And ComfyUI loads it through a small loader at:
-
-```text
-E:\ComfyUI\custom_nodes\comfyui_jas_nodes\__init__.py
-```
-
-That setup is useful for local development because you can edit the project outside the ComfyUI repo.
+If you are developing locally and prefer to keep the source outside your main ComfyUI directory, you can also use your own loader or symlink workflow, but that is optional and not required for normal users.
 
 ## API key setup
 
@@ -212,6 +206,18 @@ If you change node code in `nodes.py`:
 3. Test the node again
 
 In the current project structure, most normal feature work only needs changes in `nodes.py`. You usually do not need to edit `__init__.py` unless you change how modules are exported or loaded.
+
+## Standard usage for other users
+
+For a normal installation, users do not need any special loader file outside this repository.
+
+The standard setup is simply:
+
+1. Clone this repository into `ComfyUI/custom_nodes/comfyui_jas_nodes`
+2. Set the needed API key
+3. Restart ComfyUI
+
+That is enough because this repository already exports its node mappings through its own `__init__.py`.
 
 ## Debugging
 

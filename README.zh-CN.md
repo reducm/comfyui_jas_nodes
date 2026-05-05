@@ -48,6 +48,14 @@
 python -m pip install -r requirements.txt
 ```
 
+## Quick Start
+
+1. 把本仓库 clone 到 `ComfyUI/custom_nodes/comfyui_jas_nodes`
+2. 使用 `python -m pip install -r requirements.txt` 安装依赖
+3. 配置你要使用的 API Key，例如 `OPENAI_API_KEY`、`GEMINI_API_KEY` 或 `OPENROUTER_API_KEY`
+4. 重启 ComfyUI
+5. 在节点菜单里搜索 `JAS`，或者直接导入示例 workflow
+
 ## 安装方式
 
 ### 推荐的通用安装方式
@@ -60,21 +68,7 @@ ComfyUI/custom_nodes/comfyui_jas_nodes
 
 然后重启 ComfyUI。
 
-### 当前这台机器上的本地开发方式
-
-当前实际项目目录在：
-
-```text
-E:\comfyui_jas_nodes
-```
-
-ComfyUI 通过下面这个加载器文件来导入真实代码：
-
-```text
-E:\ComfyUI\custom_nodes\comfyui_jas_nodes\__init__.py
-```
-
-这种方式适合本地开发，因为可以在 ComfyUI 仓库外单独维护这个项目。
+如果你是本地开发者，也可以自己使用 loader、软链接或其他方式把源码放在 ComfyUI 目录之外，但这只是可选方案，普通用户不需要这样做。
 
 ## API Key 配置
 
@@ -212,6 +206,18 @@ OpenRouter 图生图节点支持：
 3. 再次测试节点
 
 在当前这个项目结构下，绝大多数功能修改都只需要改 `nodes.py`。通常不需要改 `__init__.py`，除非你调整了模块导出方式或者加载方式。
+
+## 普通用户的标准使用方式
+
+对于普通用户，不需要额外准备仓库外部的 loader 文件。
+
+标准安装方式就是：
+
+1. 把本仓库 clone 到 `ComfyUI/custom_nodes/comfyui_jas_nodes`
+2. 配置所需 API Key
+3. 重启 ComfyUI
+
+之所以这样就够了，是因为本仓库自己的 `__init__.py` 已经会导出节点映射。
 
 ## 调试说明
 
