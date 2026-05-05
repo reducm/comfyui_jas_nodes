@@ -4,6 +4,28 @@
 
 Custom ComfyUI nodes for direct image generation and image editing with OpenAI, Gemini, and OpenRouter.
 
+## Contents
+
+- [Why this project exists](#why-this-project-exists)
+- [What it includes](#what-it-includes)
+- [Supported nodes](#supported-nodes)
+- [Supported providers and models](#supported-providers-and-models)
+- [Requirements](#requirements)
+- [Quick Start](#quick-start)
+- [Installation](#installation)
+- [API key setup](#api-key-setup)
+- [Environment variable setup on Windows](#environment-variable-setup-on-windows)
+- [Environment variable setup on macOS and Linux](#environment-variable-setup-on-macos-and-linux)
+- [Base URL support](#base-url-support)
+- [OpenRouter image edit sizing behavior](#openrouter-image-edit-sizing-behavior)
+- [Example workflows](#example-workflows)
+- [Development workflow](#development-workflow)
+- [Standard usage for other users](#standard-usage-for-other-users)
+- [Debugging](#debugging)
+- [Notes](#notes)
+- [Security reminder](#security-reminder)
+- [License](#license)
+
 ## Why this project exists
 
 Many existing nodes, including some official or provider-branded ones, are tied to extra account login flows, provider dashboards, or platform-specific registration steps. This project is meant to stay simple: set an API key, restart ComfyUI, and use the nodes.
