@@ -232,3 +232,7 @@ OpenRouter 图生图节点支持：
 
 - 建议把 API Key 放在环境变量里，不要直接写进工作流或源码
 - 不要提交真实 key、`.env` 文件或私有配置文件
+
+## License
+
+本项目使用 MIT License，详见 `LICENSE`。

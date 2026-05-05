@@ -232,3 +232,7 @@ In the current project structure, most normal feature work only needs changes in
 
 - Keep API keys in environment variables instead of hardcoding them into workflows or source files
 - Do not commit real keys, `.env` files, or private configuration files
+
+## License
+
+This project is licensed under the MIT License. See `LICENSE`.
